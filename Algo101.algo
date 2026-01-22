@@ -1,0 +1,27 @@
+ALGORITHM algorithm_name
+VAR
+    p: STRING;
+    i: INTEGER;
+    NumWord: INTEGER;
+    NumVowel: INTEGER;
+    lengthOfSentence: INTEGER;
+BEGIN
+    write("Enter a sentence: ");
+    read(p);
+    NumWord := 0;
+    lengthOfSentence := p.length;
+    FOR i from 1 TO lengthOfSentence STEP 1 DO
+        IF (p[i] == " " ) THEN
+            NumWord := NumWord + 1;
+        END_IF
+    END_FOR
+    FOR i FROM 1 TO max lengthOfSentence STEP step  DO
+        IF (p[i] == "a" OR p[i] == "e" OR p[i] == "i" OR p[i] == "o" OR p[i] == "u" OR
+            p[i] == "A" OR p[i] == "E" OR p[i] == "I" OR p[i] == "O" OR p[i] == "U") THEN
+            NumVowel := NumVowel + 1;
+        END_IF
+    END_FOR    
+    write("Number of words: ", NumWord);
+    write("Number of vowels: ", NumVowel);
+    write("Length of the sentence: ", lengthOfSentence);
+END
